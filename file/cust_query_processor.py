@@ -61,7 +61,7 @@ def categorize_query(query):
 # ----------------------------------
 # 4. Read + Process + Write
 # ----------------------------------
-
+#utf-8 removes emojis, speical symbol
 with open(input_file, "r", encoding="utf-8") as input_file_obj:
 
     with open(output_file, "w", encoding="utf-8") as output_file_obj:
