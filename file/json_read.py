@@ -16,16 +16,24 @@ with open(input_path,"r") as file:
 
 # print(employee)
 
-input_path=Path("company.json")
-with open(input_path,"r") as file:
-    employee=json.load(file)
+# input_path=Path("company.json")
+# with open(input_path,"r") as file:
+#     employee=json.load(file)
 
 
 
-for i in employee["employees"]:
+# for i in employee["employees"]:
     
-    for j in i["skills"]:
-        print(j)
+#     for j in i["skills"]:
+#         print(j)
+
+
+input_path=Path("gpt_response.json")
+with open(input_path,"r") as file:
+    text_json=json.load(file)
+
+
+print(text_json["choices"][0]["message"]["content"]["reply"])
 
 
 

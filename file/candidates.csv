@@ -1,0 +1,6 @@
+candidate_id,name,skills,experience
+C001,Rahul,"Python, SQL, PySpark, AWS",4
+C002,Priya,"Python, Machine Learning, TensorFlow",3
+C003,John,"Java, Spring Boot, Microservices",5
+C004,Sneha,"JavaScript, React, HTML, CSS",2
+C005,Anil,"Python, SQL, Machine Learning",6
