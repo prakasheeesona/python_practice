@@ -7,8 +7,33 @@ import re
 # ----------------------------------
 
 input_file = Path("data/customer_queries.txt")
+print(input_file)
 output_file = Path("output/processed_queries.txt")
+print(output_file)
+print(Path.cwd())
 
+if input_file.exists():
+    if input_file.is_file():
+        print("input folder and file exists")
+    elif input_file.is_dir():
+        print("is a directory")
+        exit(0)
+    else:
+        print("do nothing")
+else:
+    exit(0)
+    print("does not exists")
+
+processing_path=Path("prakash1123/")
+processing_path.mkdir(exist_ok=True)
+# for file in processing_path.iterdir():
+#     print(file)
+
+data_dir=Path("../file/")
+print("prakash",data_dir)
+csv_files=data_dir.glob("*.txt")
+for i in csv_files:
+    print(i)
 
 # ----------------------------------
 # 2. Text Processing
