@@ -1,0 +1,8 @@
+Q: What is the return period?
+A: Customers can return products within 30 days.
+
+Q: Is free shipping available?
+A: Free shipping is available for orders above Rs. 999.
+
+Q: How can I contact support?
+A: Customers can contact support through email or phone.

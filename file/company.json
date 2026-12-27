@@ -1,0 +1,15 @@
+{
+"company":"OpenAI",
+"employees":[
+	{
+			"name":"Prakash",
+            "skills":["Spark","Azure Darabricks"]
+	},
+
+	{
+			"name":"Alice",
+            "skills":["Python","AI"]
+			
+	}
+]
+}

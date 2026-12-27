@@ -1,0 +1,21 @@
+Query: how can i return my product
+Category: RETURN
+
+Query: where is my order
+Category: ORDER
+
+Query: i want to cancel my order
+Category: CANCEL
+
+Query: how can i get a refund
+Category: REFUND
+
+Query: can i change my delivery address
+Category: DELIVERY
+
+Query: i have not received my order yet
+Category: ORDER
+
+Query: how can i contact customer support
+Category: SUPPORT
+

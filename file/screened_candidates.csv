@@ -1,0 +1,6 @@
+candidate_id,name,skills,experience,recommended_role
+C001,Rahul,"Python, SQL, PySpark, AWS",4,Data Engineer
+C002,Priya,"Python, Machine Learning, TensorFlow",3,No match found
+C003,John,"Java, Spring Boot, Microservices",5,Java Developer
+C004,Sneha,"JavaScript, React, HTML, CSS",2,No match found
+C005,Anil,"Python, SQL, Machine Learning",6,Data Engineer
